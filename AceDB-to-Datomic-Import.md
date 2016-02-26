@@ -67,14 +67,8 @@ The paths should be full paths and the actions required options are listed withi
 
 I anticipate that most of the time people will be using the tool to run from beginning to end and will choose the action "all actions". Other then this flag the actions are listed individually and in the order they should be run.
 
-
-## Creating the DB and loading the schema
-
-It's fine to use an in-memory database (datomic:mem://...) for testing purposes so long as you're not planning to load the whole database.
-
-## Making a datomic-schema view of the schema
-
-Not required, but potentially useful to see what's going on.
+###Example Command
+lein run ace-to-datomic all-import-actions --url=datomic:ddb://us-east-1/wormbase/WS252 --log-dir=/datastore/datomic/tmp/datomic/import-logs-WS252/ --model=models.wrm.WS252.annot --acedump-dir=/datastore/datomic/dumps/WS252_dump/ --schema-filename=schema252.edn -v
 
 ## Converting ace dumps to Datomic-log format
 
